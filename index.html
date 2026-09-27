@@ -118,7 +118,8 @@
             
             <div class="visual-footer">
               <span><i class="fa-solid fa-circle-check"></i> FIFO/FEFO Ativado</span>
-              <span>Integrado ao ERP</span>
+              <span><i class="fa-solid fa-industry"></i> Line Feed & BOM</span>
+              <span><i class="fa-solid fa-truck-fast"></i> Cross-Docking</span>
             </div>
           </div>
         </div>
@@ -220,6 +221,32 @@
             <p>Garanta que os lotes prestes a vencer saiam primeiro. O sistema busca automaticamente o estoque mais antigo otimizando a movimentação.</p>
           </div>
         </div>
+
+        <!-- Line Feed & BOM Multinível -->
+        <div class="feature-item reveal">
+          <div class="feature-icon-wrapper">
+            <div class="feature-icon" style="color: #38bdf8;">
+              <i class="fa-solid fa-industry"></i>
+            </div>
+          </div>
+          <div class="feature-info">
+            <h3>Line Feed & BOM Multinível (JIT)</h3>
+            <p>Gestão de Ordens de Produção (OPs) e Ficha Técnica com múltiplos níveis de subconjuntos. Criação de Sub-OPs em cascata, reserva FEFO, controle de refugo e retorno de sobras.</p>
+          </div>
+        </div>
+
+        <!-- Cross-Docking Oportunista -->
+        <div class="feature-item reveal">
+          <div class="feature-icon-wrapper">
+            <div class="feature-icon" style="color: #f59e0b;">
+              <i class="fa-solid fa-truck-ramp-box"></i>
+            </div>
+          </div>
+          <div class="feature-info">
+            <h3>Cross-Docking Oportunista & Cargas Ágeis</h3>
+            <p>Roteamento direto da doca de recebimento para a expedição sem necessidade de estocagem intermediária, acelerando a rotatividade de cargas e reduzindo custos operacionais.</p>
+          </div>
+        </div>
         
         <!-- Mapa de Calor -->
         <div class="feature-item reveal">
@@ -231,6 +258,32 @@
           <div class="feature-info">
             <h3>Mapa Visual (Heat Map)</h3>
             <p>Interface gráfica interativa para auditar e gerenciar posições em tempo real. Identifique facilmente endereços vagos, ocupados e incompletos.</p>
+          </div>
+        </div>
+
+        <!-- Inventário Cego & Mobile -->
+        <div class="feature-item reveal">
+          <div class="feature-icon-wrapper">
+            <div class="feature-icon" style="color: #10b981;">
+              <i class="fa-solid fa-clipboard-check"></i>
+            </div>
+          </div>
+          <div class="feature-info">
+            <h3>Inventário Cego & Auditoria Mobile</h3>
+            <p>Auditorias físicas com contagem cega sem exibição prévia de saldo, conciliação ágil de divergências e aplicativo Android dedicado com leitor de código de barras para coletores.</p>
+          </div>
+        </div>
+
+        <!-- Importação em Lote -->
+        <div class="feature-item reveal">
+          <div class="feature-icon-wrapper">
+            <div class="feature-icon" style="color: #22c55e;">
+              <i class="fa-solid fa-file-excel"></i>
+            </div>
+          </div>
+          <div class="feature-info">
+            <h3>Importação em Lote (Excel & CSV)</h3>
+            <p>Carga massiva de Notas Fiscais, múltiplos romaneios de expedição, estruturas de produtos (BOM) e Ordens de Produção com validação de estoque e modelos para download.</p>
           </div>
         </div>
         
@@ -270,31 +323,42 @@
           <div class="op-card-icon">
             <i class="fa-solid fa-square-plus"></i>
           </div>
-          <h3>Recepção de Materiais</h3>
+          <h3>Recepção & Conferência</h3>
           <p>
-            Controle ágil na recepção de insumos e materiais de produção. Validação automática de Notas Fiscais, conferência de lotes e direcionamento inteligente para os endereços ideais de estoque.
+            Controle ágil na recepção de insumos e mercadorias. Validação automática de Notas Fiscais via XML/Excel, conferência cega de volumes e direcionamento inteligente para endereços ideais de estoque.
           </p>
         </div>
         
         <!-- Line Feed -->
         <div class="op-card reveal">
-          <div class="op-card-icon">
-            <i class="fa-solid fa-dolly"></i>
+          <div class="op-card-icon" style="color: #38bdf8;">
+            <i class="fa-solid fa-industry"></i>
           </div>
-          <h3>Line Feed (Abastecimento de Linha)</h3>
+          <h3>Line Feed & Manufatura (JIT)</h3>
           <p>
-            Alimentação otimizada e contínua de linhas de produção. O sistema gerencia demandas de peças (just-in-time), minimizando paradas de fábrica e organizando o fluxo de componentes.
+            Alimentação contínua de linhas fabris com Ficha Técnica (BOM) multinível, disparo de Sub-OPs em cascata para pré-montagens, reserva FEFO no estoque, apontamento de refugo e devolução de sobras.
           </p>
         </div>
         
-        <!-- Outras Operações -->
+        <!-- Cross-Docking -->
         <div class="op-card reveal">
-          <div class="op-card-icon">
-            <i class="fa-solid fa-arrows-spin"></i>
+          <div class="op-card-icon" style="color: #f59e0b;">
+            <i class="fa-solid fa-truck-fast"></i>
           </div>
-          <h3>Movimentações & Crossdocking</h3>
+          <h3>Cross-Docking & Expedição Ágil</h3>
           <p>
-            Suporte completo para crossdocking, reabastecimento preventivo de picking, transferências entre endereços de armazém e separação em lotes para expedição rápida.
+            Transbordo direto entre docas de recebimento e expedição, agrupamento de múltiplos romaneios, unitização de pallets e despacho express sem custos de armazenagem intermediária.
+          </p>
+        </div>
+
+        <!-- Armazém Geral & 3PL -->
+        <div class="op-card reveal">
+          <div class="op-card-icon" style="color: #10b981;">
+            <i class="fa-solid fa-boxes-packing"></i>
+          </div>
+          <h3>Armazém Geral & Operações 3PL</h3>
+          <p>
+            Gestão de estoques próprios ou de terceiros com regras de faturamento logístico configuráveis por diária, armazenagem e movimentação, com auditoria contínua e aplicativo móvel Android.
           </p>
         </div>
       </div>
@@ -332,6 +396,9 @@
             </button>
             <button class="demo-tab" data-tab="tab-query" id="btnTabQuery">
               <i class="fa-solid fa-magnifying-glass"></i> Consulta de Estoque
+            </button>
+            <button class="demo-tab" data-tab="tab-linefeed" id="btnTabLineFeed">
+              <i class="fa-solid fa-industry"></i> Line Feed & Manufatura
             </button>
           </div>
         </div>
@@ -562,6 +629,133 @@
             </div>
           </div>
           
+          <!-- TELA 4: LINE FEED & MANUFATURA (BOM MULTINÍVEL) SIMULADA -->
+          <div class="demo-screen" id="tab-linefeed">
+            <div class="screen-header">
+              <h3>Ordens de Produção & Abastecimento JIT (BOM Multinível)</h3>
+              <span class="status-indicator online"><i class="fa-solid fa-industry"></i> Fábrica Conectada</span>
+            </div>
+
+            <div class="screen-dashboard-grid">
+              <div class="dash-card">
+                <span class="dash-card-icon" style="background: rgba(56, 189, 248, 0.15); color: #38bdf8;"><i class="fa-solid fa-clipboard-list"></i></span>
+                <div class="dash-card-info">
+                  <h4>OPs Ativas</h4>
+                  <p class="dash-value">6 Ordens</p>
+                </div>
+              </div>
+              <div class="dash-card">
+                <span class="dash-card-icon green"><i class="fa-solid fa-dolly"></i></span>
+                <div class="dash-card-info">
+                  <h4>Abastecidas na Linha</h4>
+                  <p class="dash-value">4 Linhas</p>
+                </div>
+              </div>
+              <div class="dash-card">
+                <span class="dash-card-icon purple"><i class="fa-solid fa-sitemap"></i></span>
+                <div class="dash-card-info">
+                  <h4>Sub-OPs em Cascata</h4>
+                  <p class="dash-value">8 Subconjuntos</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tabela Simulada de OPs com Hierarquia e Destaque Sub-OP -->
+            <div class="demo-op-table-container">
+              <div class="demo-op-table-title">
+                <span><i class="fa-solid fa-list-check"></i> Monitor de Chão de Fábrica (Just-in-Time)</span>
+                <small style="color: var(--text-muted);">Simulação da visualização hierárquica e explosão multinível</small>
+              </div>
+              <table class="query-table demo-op-table">
+                <thead>
+                  <tr>
+                    <th style="width: 24%;">Nº da OP</th>
+                    <th style="width: 30%;">Produto / Subconjunto</th>
+                    <th style="width: 20%;">Linha de Destino</th>
+                    <th style="width: 10%; text-align: center;">Qtd</th>
+                    <th style="width: 16%; text-align: center;">Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <!-- OP Pai -->
+                  <tr class="tr-demo-op-pai">
+                    <td>
+                      <div class="demo-op-numero-box">
+                        <strong>OP-EIXO-3957</strong>
+                        <span class="badge-demo-tag">Principal</span>
+                      </div>
+                    </td>
+                    <td><strong>Eixo Traseiro Ônibus</strong> <small style="color: #94a3b8;">(EIX-001)</small></td>
+                    <td><span class="badge-demo-linha">LIN-MONTAGEM-FINAL</span></td>
+                    <td style="text-align: center;"><strong>10 un</strong></td>
+                    <td style="text-align: center;"><span class="badge-demo-status status-prod">EM PRODUÇÃO</span></td>
+                  </tr>
+                  <!-- Sub-OP Filha Grifada (Neon) -->
+                  <tr class="tr-demo-sub-op">
+                    <td>
+                      <div class="demo-subop-numero-box">
+                        <span class="sub-op-arrow">↳</span>
+                        <strong>OP-EIXO-3957-DIF</strong>
+                      </div>
+                      <span class="badge-demo-subop">⚙️ Sub-OP (Nível 1)</span>
+                    </td>
+                    <td>
+                      <strong style="color: #38bdf8;">⚙️</strong> <strong>Conjunto Diferencial</strong> <small style="color: #94a3b8;">(DIF-001)</small>
+                    </td>
+                    <td><span class="badge-demo-linha-sub">LIN-PRE-DIFERENCIAL</span></td>
+                    <td style="text-align: center;"><strong>10 un</strong></td>
+                    <td style="text-align: center;"><span class="badge-demo-status status-abast">ABASTECIDA</span></td>
+                  </tr>
+                  <!-- Sub-OP Filha Carcaça -->
+                  <tr class="tr-demo-sub-op">
+                    <td>
+                      <div class="demo-subop-numero-box">
+                        <span class="sub-op-arrow">↳</span>
+                        <strong>OP-EIXO-3957-CAR</strong>
+                      </div>
+                      <span class="badge-demo-subop">⚙️ Sub-OP (Nível 1)</span>
+                    </td>
+                    <td>
+                      <strong style="color: #38bdf8;">⚙️</strong> <strong>Carcaça do Eixo</strong> <small style="color: #94a3b8;">(CAR-001)</small>
+                    </td>
+                    <td><span class="badge-demo-linha-sub">LIN-PRE-CARCACA</span></td>
+                    <td style="text-align: center;"><strong>10 un</strong></td>
+                    <td style="text-align: center;"><span class="badge-demo-status status-concl">CONCLUÍDA</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Semáforo de BOM Explodida -->
+            <div class="demo-bom-preview">
+              <div class="demo-bom-header">
+                <h4><i class="fa-solid fa-diagram-project"></i> Ficha Técnica (BOM) & Semáforo de Saldo em Armazém</h4>
+                <span class="status-bom-ok"><i class="fa-solid fa-circle-check"></i> 100% dos Insumos Disponíveis</span>
+              </div>
+              <div class="demo-bom-grid">
+                <div class="bom-item-card">
+                  <div class="bom-item-name">Coroa Dentada 41D (COR-001)</div>
+                  <div class="bom-item-calc">Requerido: 10 un | Estoque: <strong>120 un</strong></div>
+                  <span class="bom-badge-ok"><i class="fa-solid fa-check"></i> Disponível</span>
+                </div>
+                <div class="bom-item-card">
+                  <div class="bom-item-name">Pinhão Cônico 9D (PIN-001)</div>
+                  <div class="bom-item-calc">Requerido: 10 un | Estoque: <strong>85 un</strong></div>
+                  <span class="bom-badge-ok"><i class="fa-solid fa-check"></i> Disponível</span>
+                </div>
+                <div class="bom-item-card">
+                  <div class="bom-item-name">Rolamento Cônico (ROL-001)</div>
+                  <div class="bom-item-calc">Requerido: 20 un | Estoque: <strong>240 un</strong></div>
+                  <span class="bom-badge-ok"><i class="fa-solid fa-check"></i> Disponível</span>
+                </div>
+                <div class="bom-item-card">
+                  <div class="bom-item-name">Engrenagens Satélites (SAT-001)</div>
+                  <div class="bom-item-calc">Requerido: 40 un | Estoque: <strong>310 un</strong></div>
+                  <span class="bom-badge-ok"><i class="fa-solid fa-check"></i> Disponível</span>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
